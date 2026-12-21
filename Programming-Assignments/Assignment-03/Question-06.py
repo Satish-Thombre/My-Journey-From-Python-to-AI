@@ -12,6 +12,8 @@ def exam_result(No):
   else:
     return False
 
+# exam_result = lambda No: No >=35 ---> Using lambda function.
+
 def main():
   Marks = int(input("Please enter Marks : "))
 
