@@ -1,4 +1,4 @@
-# Write a program which contain one function named as Display() that prints "Jay Ganesh" on console.
+# Write a program which contain one function named as Display() that prints "Jay Ganesh" on console..
 
 def Display():
   print("Jay Ganesh")
