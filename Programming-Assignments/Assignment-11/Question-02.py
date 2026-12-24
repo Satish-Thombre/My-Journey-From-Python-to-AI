@@ -11,11 +11,21 @@ def DigitCount(No):
 
    return count
 
+def DigitCount1(No): # by coverting int to str and iterate through it.
+    Num = str(No)
+    count = 0
+    for i in Num:
+        count += 1
+    return count
+
 def main():
     Num = int(input("Please enter number : "))
 
     result = DigitCount(Num)
     print("Count of digit : ",result)
+
+    result1 = DigitCount1(Num)
+    print("Count of digit1 : ",result1)
 
 if __name__ == "__main__":
     main()
