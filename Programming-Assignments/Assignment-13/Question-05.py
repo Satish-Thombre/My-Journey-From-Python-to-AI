@@ -1,8 +1,6 @@
 # Write a program which accepts marks and diplays grade.
 
 def grade():
-    Marks = int(input("Please enter marks : "))
-
     if Marks >= 75:
         print("Distination")
     elif Marks >= 60:
@@ -12,5 +10,9 @@ def grade():
     elif Marks < 50:
         print ("Failed")
 
+def main():
+    Marks = int(input("Please enter marks : "))
+    grade(Marks)
+
 if __name__ == "__main__":
-    grade()
+    main()
