@@ -1,4 +1,4 @@
-# write a lambda function using filter() which accepts list of numbers 
+# write a lambda function using reduce() which accepts list of numbers 
 # And returns addition of all elements.
 
 from functools import reduce
