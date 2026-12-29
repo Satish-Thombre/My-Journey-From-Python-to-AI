@@ -1,14 +1,15 @@
-# write a program which accept one number and return * pattern.
+# write a program which accept one number and to return number pattern.
 
-def star_pattern(No):
-    for i in range(No+1,1,-1):
-        print("* "*No)
-        No = No - 1
+def num_pattern(No):
+    for i in range(1,No+1):
+        for j in range(1,No+1):
+            print(j,end="  ")
+        print(" ")
 
 def main():
     No1 = int(input("Enter number : "))
 
-    star_pattern(No1)
+    num_pattern(No1)
 
 if __name__ == "__main__":
     main()
