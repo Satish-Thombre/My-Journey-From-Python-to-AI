@@ -2,7 +2,7 @@
 # Return maximum number from that list.
 
 def max_number(No):
-    no1 = 1
+    no1 = No[0]
     for i in No:
         if i >= no1:
             no1 = i
